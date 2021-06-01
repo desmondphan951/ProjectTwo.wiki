@@ -1,0 +1,12 @@
+https://stats.oecd.org/Index.aspx?DataSetCode=MEI_BOP6
+http://stats.oecd.org/Index.aspx?DataSetCode=MEI_BTS_COS
+http://stats.oecd.org/Index.aspx?DataSetCode=MEI_BTS_COS
+http://stats.oecd.org/Index.aspx?DataSetCode=MEI_FIN
+http://stats.oecd.org/Index.aspx?DataSetCode=MEI_REAL
+http://stats.oecd.org/Index.aspx?DataSetCode=MEI_TRD
+http://stats.oecd.org/Index.aspx?DataSetCode=STLABOUR
+https://stats.oecd.org/Index.aspx?DataSetCode=PRICES_CPI
+http://stats.oecd.org/Index.aspx?DataSetCode=MEI_PRICES_PPI
+http://stats.oecd.org/Index.aspx?DataSetCode=PPPGDP
+http://stats.oecd.org/Index.aspx?DataSetCode=CPL
+http://stats.oecd.org/Index.aspx?DataSetCode=QNA
