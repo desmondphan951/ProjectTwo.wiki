@@ -9,9 +9,11 @@ Machine learning to predict GDP
 List of top industries in the country  
 Language processing 
 
-30-60 Stocks
-Trading strategy selects 10 stocks to build portfolio
-Buy/Sell signals
+Portfolio selection from 50 Stocks
+Selects 5-8 stocks to build portfolio
+
+Trading strategy
+Determines Buy/Sell signals for portfolio
 
 Backtest
 
